@@ -4,20 +4,77 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jesse Cisneros — founder, inventor, captain</title>
-<meta name="description" content="Jesse Cisneros: self-made founder of Shadow Surveillance, Jobsite Sentry, AIM, ChatPrism Labs and CygnusTech; inventor on three U.S. patent filings including the Cisneros Transplant Test; licensed captain.">
+<meta name="description" content="Jesse Cisneros: self-made founder of three security companies that grossed $40M+, inventor on three U.S. patent filings and the Cisneros Transplant Test.">
+<meta name="author" content="Jesse Cisneros">
+<meta name="theme-color" content="#141516">
+<link rel="canonical" href="https://jessecisneros.com/">
+
+<!-- Link previews: WhatsApp, LinkedIn, iMessage, X -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Jesse Cisneros">
+<meta property="og:title" content="Jesse Cisneros — founder, inventor, captain">
+<meta property="og:description" content="High-school and college dropout. Three industrial-security companies that have grossed more than $40 million. Three U.S. patent filings in AI and physics-based computing. Twenty thousand nautical miles.">
+<meta property="og:url" content="https://jessecisneros.com/">
+<meta property="og:image" content="https://jessecisneros.com/jc_hero.jpg">
+<meta property="og:image:alt" content="Jesse Cisneros">
+<meta property="profile:first_name" content="Jesse">
+<meta property="profile:last_name" content="Cisneros">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Jesse Cisneros — founder, inventor, captain">
+<meta name="twitter:description" content="Three industrial-security companies that have grossed more than $40 million. Three U.S. patent filings. The Cisneros Transplant Test.">
+<meta name="twitter:image" content="https://jessecisneros.com/jc_hero.jpg">
+
+<!-- Browser-tab icon, built in so there is no extra file to upload -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='8' fill='%23141516'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia,serif' font-size='30' fill='%23FBFAF7'%3EJC%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Public+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
-<link rel="icon" type="image/x-icon" href="/favicon.ico">   
+
+<!-- Tells Google who this page is about and which profiles are his -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jesse Cisneros",
+  "url": "https://jessecisneros.com/",
+  "image": "https://jessecisneros.com/jc_hero.jpg",
+  "jobTitle": "Founder and inventor",
+  "description": "Self-made founder of Shadow Surveillance, Jobsite Sentry, Advanced Industrial Monitoring, ChatPrism Labs and CygnusTech; inventor on three U.S. patent filings including the Cisneros Transplant Test.",
+  "email": "mailto:jesse@chatprism.com",
+  "worksFor": [
+    {"@type": "Organization", "name": "ChatPrism Labs", "url": "https://chatprism.com"},
+    {"@type": "Organization", "name": "CygnusTech"},
+    {"@type": "Organization", "name": "Jobsite Sentry"},
+    {"@type": "Organization", "name": "Advanced Industrial Monitoring"}
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/jessecisneros",
+    "https://github.com/JesseCisneros",
+    "https://open.spotify.com/artist/749skdE0RFK7NwC84FDn3o"
+  ]
+}
+</script>
+
 <style>
 /* Layout: one column, ~66ch measure, a dark masthead, sections as rules not cards */
 :root{--bg:#FBFAF7;--fg:#141516;--mute:#5F6368;--rule:#DAD8D1;--accent:#B8431E;--mast:#141516;--mastfg:#FBFAF7;--display:'Fraunces',Georgia,serif;--body:'Public Sans',system-ui,sans-serif;--mono:'JetBrains Mono',monospace}
+
+
 *{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.6}
 a{color:var(--fg)}a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;z-index:10;background:var(--bg);color:var(--fg);padding:10px 14px}
+.skip:focus{left:10px;top:10px}
 .wrap{max-width:1100px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
 header.mast{background:var(--mast);color:var(--mastfg)}
 header.mast .wrap{padding-block:18px;display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center;justify-content:space-between}
 header.mast a{color:var(--mastfg);text-decoration:none}
 header.mast nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;font-weight:500}
+header.mast nav a{padding:6px 0}
+header.mast nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .brand{font-family:var(--display);font-size:20px;letter-spacing:-.01em}
 .hero .wrap{padding-block:72px 56px;display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,380px);gap:36px 64px;align-items:center}
 .hero img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:4px}
@@ -25,8 +82,11 @@ header.mast nav{display:flex;flex-wrap:wrap;gap:4px 22px;font-size:15px;font-wei
 .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 18px}
 h1{font-family:var(--display);font-weight:400;font-size:clamp(40px,7vw,86px);line-height:1;letter-spacing:-.025em;margin:0 0 26px;max-width:14ch;text-wrap:balance}
 .lede{font-size:clamp(19px,2.2vw,24px);line-height:1.45;max-width:38em;color:#2A2C30;margin:0 0 30px}
-.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--fg);color:var(--bg);text-decoration:none;font-weight:500;border-radius:3px}
-.cta.ghost{background:transparent;color:var(--fg);border:1px solid var(--fg);margin-left:10px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.cta{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--fg);color:var(--bg);border:1px solid var(--fg);text-decoration:none;font-weight:500;border-radius:3px}
+.cta:hover{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.cta.ghost{background:transparent;color:var(--fg)}
+.cta.ghost:hover{background:transparent;border-color:var(--accent);color:var(--accent)}
 .facts{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .facts .wrap{padding-block:26px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px 32px}
 .fact b{display:block;font-family:var(--display);font-size:30px;font-weight:600;letter-spacing:-.02em;line-height:1.1;font-variant-numeric:tabular-nums}
@@ -38,9 +98,14 @@ section.sec+section.sec{border-top:1px solid var(--rule)}
 .prose p{margin:0 0 18px}
 .prose h2{font-family:var(--display);font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1.1;letter-spacing:-.02em;margin:0 0 22px;text-wrap:balance}
 .prose em{font-family:var(--display);font-style:italic;font-size:1.06em}
+.built{list-style:none;margin:0 0 18px;padding:0;border-top:1px solid var(--rule)}
+.built li{padding:10px 0;border-bottom:1px solid var(--rule)}
 table{width:100%;border-collapse:collapse;font-size:16px}
 th{text-align:left;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:500;padding:0 16px 10px 0;border-bottom:1px solid var(--fg)}
 td{padding:14px 16px 14px 0;border-bottom:1px solid var(--rule);vertical-align:top}
+
+
+
 td.d{font-family:var(--mono);font-size:14px;color:var(--mute);white-space:nowrap}
 .cos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px 40px}
 .co h3{font-family:var(--display);font-weight:600;font-size:22px;margin:0 0 6px;letter-spacing:-.01em}
@@ -50,14 +115,27 @@ footer{background:var(--mast);color:var(--mastfg)}
 footer .wrap{padding-block:40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;font-size:15px}
 footer a{color:var(--mastfg)}
 .tw{overflow-x:auto}
-@media (max-width:720px){section.sec .wrap{grid-template-columns:1fr;gap:12px}.cta.ghost{margin:10px 0 0}}
-@media (prefers-reduced-motion:no-preference){a{transition:color .15s}}
+@media (max-width:720px){
+  .hero .wrap{padding-block:48px 40px}
+  section.sec .wrap{grid-template-columns:1fr;gap:12px;padding-block:48px}
+  /* Record table: each row becomes a stacked block so nothing gets squeezed on a phone */
+  .tw{overflow-x:visible}
+  table,tbody,tr,td{display:block}
+  thead{position:absolute;left:-9999px}
+  tbody{border-top:1px solid var(--fg)}
+  tr{padding:14px 0;border-bottom:1px solid var(--rule)}
+  td{padding:0;border:0}
+  td.d{margin-bottom:4px}
+  td:last-child{margin-top:6px;font-size:14px;color:var(--mute)}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}a{transition:color .15s}.cta{transition:color .15s,background-color .15s,border-color .15s}}
 </style>
 </head>
 <body>
+<a class="skip" href="#story">Skip to content</a>
 <header class="mast"><div class="wrap">
 <a class="brand" href="#top">Jesse Cisneros</a>
-<nav><a href="#story">Story</a><a href="#test">The test</a><a href="#record">Record</a><a href="#companies">Companies</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Sections"><a href="#story">Story</a><a href="#test">The test</a><a href="#record">Record</a><a href="#companies">Companies</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
@@ -66,9 +144,9 @@ footer a{color:var(--mastfg)}
 <p class="eyebrow">Founder · Inventor · Captain</p>
 <h1>I build things that have to work, then prove they do.</h1>
 <p class="lede">High-school and college dropout. Three industrial-security companies that have grossed more than $40 million. Three U.S. patent filings in AI and physics-based computing. Twenty thousand nautical miles. The Cisneros Transplant Test — the first test built to check whether an AI that says it improved itself actually did.</p>
-<a class="cta" href="#test">Read about the test</a><a class="cta ghost" href="#contact">Work with my companies</a>
+<div class="ctas"><a class="cta" href="#test">Read about the test</a><a class="cta ghost" href="#contact">Work with my companies</a></div>
 </div>
-<img src="jc_hero.jpg" alt="Jesse Cisneros" width="1200" height="1500" fetchpriority="high">
+<img src="jc_hero.jpg" alt="Jesse Cisneros" width="1200" height="1500" fetchpriority="high" decoding="async">
 </div></section>
 
 <div class="facts"><div class="wrap">
@@ -83,8 +161,23 @@ footer a{color:var(--mastfg)}
 <div class="prose">
 <h2>A smart kid with grit, and nothing else.</h2>
 <p>I never finished high school. I never finished college either. What I had was a habit of building the thing in front of me until it worked, and then selling it.</p>
+
+
+
+
 <p>My first real company, Shadow Surveillance, founded in 2012, put cameras and monitoring on job sites that insurers and contractors had written off as unprotectable. I sold it. I built the next one, Jobsite Sentry, around what I'd learned: AI-enhanced surveillance towers that watch construction and industrial sites around the clock, now deployed across the United States. Advanced Industrial Monitoring came in 2020. Across twelve years the three have grossed more than $40 million. None of it was inherited, raised, or lucky.</p>
-<p>Along the way I designed and directed the technology myself: a fleet of more than 300 solar- and Starlink-powered surveillance units with AI false-alarm filtering and our own NVIDIA Jetson recorder; a 24/7 monitoring center; the Jobsite Sentry and AIMonit apps on the App Store and Google Play, with live PTZ video, LiDAR scanning and measurement, YOLO object counting, an MSHA safety AI assistant and license-plate recognition; Command Center, our in-house ERP and CRM with AI quote generation, an AI phone receptionist and 3D site reconstruction, which replaced a ten-year-old platform in 2025; drone flyovers of working quarries; a Telegram blockchain game with its own token, pitched at Puerto Rico Blockchain Week; and a persona-chat AI engine on iOS, web and Telegram. Customers: D.R. Horton, Martin Marietta, Vulcan Materials, CalPortland, Holcim, Brookfield Properties, Meritage Homes. In 2024 I opened CygnusTech in Dubai Silicon Oasis to build all of it, and in 2025 and 2026 I went after the hardest problems I could find and filed three U.S. patent applications: a room-temperature probabilistic processor that couples spintronic devices to a photonic mesh, a computing architecture that programs the <em>curvature</em> of resonant structures instead of flipping logic gates, and a test for AI that claims to improve itself.</p>
+<p>Along the way I designed and directed the technology myself:</p>
+<ul class="built">
+<li>A fleet of more than 300 solar- and Starlink-powered surveillance units with AI false-alarm filtering and our own NVIDIA Jetson recorder</li>
+<li>A 24/7 monitoring center</li>
+<li>The Jobsite Sentry and AIMonit apps on the App Store and Google Play, with live PTZ video, LiDAR scanning and measurement, YOLO object counting, an MSHA safety AI assistant and license-plate recognition</li>
+<li>Command Center, our in-house ERP and CRM with AI quote generation, an AI phone receptionist and 3D site reconstruction, which replaced a ten-year-old platform in 2025</li>
+<li>Drone flyovers of working quarries</li>
+<li>A Telegram blockchain game with its own token, pitched at Puerto Rico Blockchain Week</li>
+<li>A persona-chat AI engine on iOS, web and Telegram</li>
+</ul>
+<p>Customers: D.R. Horton, Martin Marietta, Vulcan Materials, CalPortland, Holcim, Brookfield Properties, Meritage Homes.</p>
+<p>In 2024 I opened CygnusTech in Dubai Silicon Oasis to build all of it, and in 2025 and 2026 I went after the hardest problems I could find and filed three U.S. patent applications: a room-temperature probabilistic processor that couples spintronic devices to a photonic mesh, a computing architecture that programs the <em>curvature</em> of resonant structures instead of flipping logic gates, and a test for AI that claims to improve itself.</p>
 <p>Education: see Bill Gates, et al.</p>
 </div>
 </div></section>
@@ -103,18 +196,22 @@ footer a{color:var(--mastfg)}
 <section class="sec" id="record"><div class="wrap">
 <p class="label">Record</p>
 <div class="prose" style="max-width:none">
-<div class="tw"><table>
-<thead><tr><th>When</th><th>What</th><th>Status</th></tr></thead>
-<tbody>
-<tr><td class="d">Oct 2026</td><td>Cisneros Transplant Test — paired transplant instrument for measuring heritability of a machine-learning improvement procedure</td><td>U.S. provisional patent application; paper to arXiv</td></tr>
-<tr><td class="d">Nov 2025</td><td>GDCSC — geometric transformation computing via programmable resonant manifolds with curvature-based programming</td><td>U.S. provisional patent application</td></tr>
-<tr><td class="d">Oct 2025</td><td>AURION Compute — hybrid photonic–spintronic probabilistic annealing processor with self-calibrating control</td><td>U.S. application 19/368,201, in examination</td></tr>
-<tr><td class="d">2024</td><td>EchoTwinAI — persona-chat AI engine shipped to iOS, web and Telegram</td><td>Shipped</td></tr>
-<tr><td class="d">2025–26</td><td>Command Center — in-house ERP/CRM for Jobsite Sentry and AIM: AI quote generation, AI phone receptionist, work orders, 3D site reconstruction, LPR, law-enforcement access; web, iOS and Android</td><td>Live</td></tr>
-<tr><td class="d">2024–25</td><td>Jobsite Sentry &amp; AIMonit apps — live PTZ video, LiDAR scan and measurement, YOLO object counting, MSHA AI assistant</td><td>App Store &amp; Google Play</td></tr>
-<tr><td class="d">Dec 2024</td><td>Mintyze — Telegram AR coin-hunt game with the $MNTY token and white paper</td><td>Pitched at Puerto Rico Blockchain Week</td></tr>
-<tr><td class="d">2014–</td><td>Jobsite Sentry and Advanced Industrial Monitoring — 300+ solar/Starlink AI surveillance units, 24/7 monitoring, video analytics</td><td>Operating, U.S.</td></tr>
-<tr><td class="d">2012</td><td>Shadow Surveillance — job-site camera and monitoring company</td><td>Sold</td></tr>
+<div class="tw"><table role="table">
+
+
+
+
+<thead role="rowgroup"><tr role="row"><th role="columnheader" scope="col">When</th><th role="columnheader" scope="col">What</th><th role="columnheader" scope="col">Status</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell" class="d">Oct 2026</td><td role="cell">Cisneros Transplant Test — paired transplant instrument for measuring heritability of a machine-learning improvement procedure</td><td role="cell">U.S. provisional patent application; paper to arXiv</td></tr>
+<tr role="row"><td role="cell" class="d">Nov 2025</td><td role="cell">GDCSC — geometric transformation computing via programmable resonant manifolds with curvature-based programming</td><td role="cell">U.S. provisional patent application</td></tr>
+<tr role="row"><td role="cell" class="d">Oct 2025</td><td role="cell">AURION Compute — hybrid photonic–spintronic probabilistic annealing processor with self-calibrating control</td><td role="cell">U.S. application 19/368,201, in examination</td></tr>
+<tr role="row"><td role="cell" class="d">2024</td><td role="cell">EchoTwinAI — persona-chat AI engine shipped to iOS, web and Telegram</td><td role="cell">Shipped</td></tr>
+<tr role="row"><td role="cell" class="d">2025–26</td><td role="cell">Command Center — in-house ERP/CRM for Jobsite Sentry and AIM: AI quote generation, AI phone receptionist, work orders, 3D site reconstruction, LPR, law-enforcement access; web, iOS and Android</td><td role="cell">Live</td></tr>
+<tr role="row"><td role="cell" class="d">2024–25</td><td role="cell">Jobsite Sentry &amp; AIMonit apps — live PTZ video, LiDAR scan and measurement, YOLO object counting, MSHA AI assistant</td><td role="cell">App Store &amp; Google Play</td></tr>
+<tr role="row"><td role="cell" class="d">Dec 2024</td><td role="cell">Mintyze — Telegram AR coin-hunt game with the $MNTY token and white paper</td><td role="cell">Pitched at Puerto Rico Blockchain Week</td></tr>
+<tr role="row"><td role="cell" class="d">2014–</td><td role="cell">Jobsite Sentry and Advanced Industrial Monitoring — 300+ solar/Starlink AI surveillance units, 24/7 monitoring, video analytics</td><td role="cell">Operating, U.S.</td></tr>
+<tr role="row"><td role="cell" class="d">2012</td><td role="cell">Shadow Surveillance — job-site camera and monitoring company</td><td role="cell">Sold</td></tr>
 </tbody></table></div>
 </div>
 </div></section>
@@ -125,15 +222,19 @@ footer a{color:var(--mastfg)}
 <div class="co"><small>Research</small><h3><a href="https://chatprism.com">ChatPrism Labs</a></h3><p>The lab in Phoenix that invents, tests and publishes. Home of the Cisneros Transplant Test and the patent filings.</p></div>
 <div class="co"><small>Engineering</small><h3>CygnusTech</h3><p>The engineering house in Dubai Silicon Oasis, founded 2024, that builds and ships for clients: AI systems, video analytics, enterprise software. This is where the dev work happens.</p></div>
 <div class="co"><small>Products</small><h3>Jobsite Sentry &amp; AIM</h3><p>AI surveillance and compliance for construction and industrial sites, deployed across the U.S.; UAE launch in progress.</p></div>
-<div class="co"><small>Off the clock</small><h3>Elation Charters · DANGRZMEX</h3><p>A crewed charter yacht in the Caribbean my wife Jennifer and I have owned and run since 2021, and AI-assisted music released as <a href="https://open.spotify.com/artist/749skdE0RFK7NwC84FDn3o">DANGRZMEX on Spotify</a> under my label RizzBroai Records.</p></div>
+<div class="co"><small>Off the clock</small><h3>Elation Charters · DANGRZMEX</h3><p>Elation, my crewed charter yacht in the Caribbean, chartering since 2021, and AI-assisted music released as <a href="https://open.spotify.com/artist/749skdE0RFK7NwC84FDn3o">DANGRZMEX on Spotify</a> under my label RizzBroai Records.</p></div>
 </div>
 </div></section>
 
 <section class="sec" id="contact"><div class="wrap">
 <p class="label">Contact</p>
 <div class="prose">
-<h2>In the UAE November through December 2026.</h2>
-<p>Speaking invitations, university replications of the test, and engineering work for CygnusTech: <strong>jesse@chatprism.com</strong>. Rizwan Mehdi, president, is in Dubai year-round.</p>
+<h2>Phoenix and Dubai.</h2>
+
+
+
+
+<p>I split my time between Arizona and the UAE, where I am through December 2026. Speaking invitations, university replications of the test, and engineering work for CygnusTech: <a href="mailto:jesse@chatprism.com"><strong>jesse@chatprism.com</strong></a>. Rizwan Mehdi, president, is in Dubai year-round.</p>
 </div>
 </div></section>
 </main>
